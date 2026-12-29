@@ -26,7 +26,8 @@
       "cover": "books/christmas-in-japan/pages/intro.webp",
       "bookFile": "books/christmas-in-japan/book.json",
       "pageCount": 7,
-      "edition": 2
+      "edition": 2,
+      "gameVersion": 1
     }
   ]
 }

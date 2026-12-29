@@ -634,5 +634,164 @@
       ]
     }
   ],
-  "edition": 2
+  "edition": 2,
+  "game": {
+    "version": 1,
+    "locale": "ja-JP",
+    "questions": [
+      {
+        "type": "choice",
+        "prompt": "日本では、クリスマスに何を食べるそうですか。",
+        "romaji": "Nihon de wa, kurisumasu ni nani o taberu sō desu ka.",
+        "english": "What do people reportedly eat at Christmas in Japan?",
+        "options": [
+          {
+            "label": "ケーキとチキン",
+            "romaji": "Kēki to chikin",
+            "english": "Cake and chicken",
+            "icon": "🍰"
+          },
+          {
+            "label": "すしとラーメン",
+            "romaji": "Sushi to rāmen",
+            "english": "Sushi and ramen",
+            "icon": "🍣"
+          },
+          {
+            "label": "パンとりんご",
+            "romaji": "Pan to ringo",
+            "english": "Bread and apples",
+            "icon": "🍎"
+          }
+        ],
+        "answer": 0,
+        "explanation": "ケーキを食べたり、チキンを食べたりするそうです。",
+        "explanationEnglish": "We heard that people eat things like cake and chicken."
+      },
+      {
+        "type": "picture",
+        "prompt": "街のイルミネーションはどの絵ですか。",
+        "romaji": "Machi no iruminēshon wa dono e desu ka.",
+        "english": "Which picture shows the decorative lights in town?",
+        "options": [
+          {
+            "label": "絵１",
+            "image": "pages/01.webp",
+            "alt": "Friends eating Christmas cake and chicken"
+          },
+          {
+            "label": "絵２",
+            "image": "pages/02.webp",
+            "alt": "Friends admiring decorative street lights"
+          },
+          {
+            "label": "絵３",
+            "image": "pages/goodbye.webp",
+            "alt": "Friends waving goodbye"
+          }
+        ],
+        "answer": 1,
+        "explanation": "街には綺麗なイルミネーションがたくさんあります。",
+        "explanationEnglish": "There are lots of lovely decorative lights in town."
+      },
+      {
+        "type": "choice",
+        "prompt": "お正月とは違って、クリスマスをどう過ごす人が多いですか。",
+        "romaji": "Oshōgatsu to wa chigatte, kurisumasu o dō sugosu hito ga ōi desu ka.",
+        "english": "Unlike New Year, how do many people spend Christmas?",
+        "options": [
+          {
+            "label": "旅行の日として",
+            "romaji": "Ryokō no hi to shite",
+            "english": "As a day for travel",
+            "icon": "✈️"
+          },
+          {
+            "label": "運動の日として",
+            "romaji": "Undō no hi to shite",
+            "english": "As a day for sports",
+            "icon": "⚽"
+          },
+          {
+            "label": "普通の日として",
+            "romaji": "Futsū no hi to shite",
+            "english": "As an ordinary day",
+            "icon": "📅"
+          }
+        ],
+        "answer": 2,
+        "explanation": "普通の日として過ごす人も多いということです。",
+        "explanationEnglish": "Many people spend it like an ordinary day."
+      },
+      {
+        "type": "choice",
+        "prompt": "「賑やか」は英語で何ですか。",
+        "romaji": "'Nigiyaka' wa Eigo de nan desu ka.",
+        "english": "What does 賑やか mean in English?",
+        "options": [
+          {
+            "label": "Quiet",
+            "icon": "🤫"
+          },
+          {
+            "label": "Lively",
+            "icon": "✨"
+          },
+          {
+            "label": "Cold",
+            "icon": "❄️"
+          }
+        ],
+        "answer": 1,
+        "explanation": "賑やか（にぎやか）は「lively」という意味です。",
+        "explanationEnglish": "Nigiyaka means lively or bustling."
+      },
+      {
+        "type": "choice",
+        "prompt": "「見てみたい」の意味は何ですか。",
+        "romaji": "'Mite mitai' no imi wa nan desu ka.",
+        "english": "What does 見てみたい mean?",
+        "options": [
+          {
+            "label": "I want to try seeing it"
+          },
+          {
+            "label": "I have already seen it"
+          },
+          {
+            "label": "I do not want to see it"
+          }
+        ],
+        "answer": 0,
+        "explanation": "「〜てみたい」は、何かをしてみたいという気持ちを表します。",
+        "explanationEnglish": "~te mitai expresses wanting to try doing or experience something."
+      },
+      {
+        "type": "picture",
+        "prompt": "みんながさようならをしている絵はどれですか。",
+        "romaji": "Minna ga sayōnara o shite iru e wa dore desu ka.",
+        "english": "Which illustration shows everyone saying goodbye?",
+        "options": [
+          {
+            "label": "絵１",
+            "image": "pages/research.webp",
+            "alt": "Friends researching Christmas"
+          },
+          {
+            "label": "絵２",
+            "image": "pages/traditions.webp",
+            "alt": "Friends exploring Christmas and New Year traditions"
+          },
+          {
+            "label": "絵３",
+            "image": "pages/goodbye.webp",
+            "alt": "Friends saying goodbye"
+          }
+        ],
+        "answer": 2,
+        "explanation": "それでは、また。",
+        "explanationEnglish": "Well then, see you again!"
+      }
+    ]
+  }
 }
