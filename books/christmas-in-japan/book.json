@@ -84,7 +84,12 @@
           "formation": "どんな + noun; place the noun directly after どんな.",
           "example": "どんな本が好きですか。",
           "exampleRomaji": "Donna hon ga suki desu ka.",
-          "translation": "What kind of books do you like?"
+          "translation": "What kind of books do you like?",
+          "lesson": {
+            "pattern": "どんな",
+            "explanation": "Use this word before a noun to ask what kind of thing you mean.",
+            "excerptMeaning": "What kind of Christmas."
+          }
         },
         {
           "pattern": "〜ています",
@@ -95,7 +100,12 @@
           "formation": "過ごす → 過ごして + います",
           "example": "今、本を読んでいます。",
           "exampleRomaji": "Ima, hon o yonde imasu.",
-          "translation": "I am reading a book now."
+          "translation": "I am reading a book now.",
+          "lesson": {
+            "pattern": "ています",
+            "explanation": "Use the te form of a verb, followed by imasu, to describe an ongoing action or continuing state.",
+            "excerptMeaning": "Are spending time."
+          }
         },
         {
           "pattern": "〜です／ますか",
@@ -106,7 +116,12 @@
           "formation": "Add か to the polite verb or です ending.",
           "example": "毎日、日本語を勉強しますか。",
           "exampleRomaji": "Mainichi, Nihongo o benkyō shimasu ka.",
-          "translation": "Do you study Japanese every day?"
+          "translation": "Do you study Japanese every day?",
+          "lesson": {
+            "pattern": "ですか、ますか",
+            "explanation": "Add the question particle ka to a polite sentence to turn it into a question.",
+            "excerptMeaning": "How are you spending it?"
+          }
         }
       ]
     },
@@ -161,7 +176,12 @@
           "formation": "Use at the start of the next sentence.",
           "example": "日本語が好きです。それで、日本語を勉強しています。",
           "exampleRomaji": "Nihongo ga suki desu. Sorede, Nihongo o benkyō shite imasu.",
-          "translation": "I like Japanese. So I am studying it."
+          "translation": "I like Japanese. So I am studying it.",
+          "lesson": {
+            "pattern": "それで",
+            "explanation": "Use this connector to introduce a result or the next action. It means so or therefore.",
+            "excerptMeaning": "So, or for that reason."
+          }
         },
         {
           "pattern": "〜について",
@@ -172,7 +192,12 @@
           "formation": "Noun + について + verb.",
           "example": "日本の文化について話します。",
           "exampleRomaji": "Nihon no bunka ni tsuite hanashimasu.",
-          "translation": "I will talk about Japanese culture."
+          "translation": "I will talk about Japanese culture.",
+          "lesson": {
+            "pattern": "について",
+            "explanation": "Put this expression after a noun to introduce the topic you are talking or learning about.",
+            "excerptMeaning": "About Christmas in Japan."
+          }
         },
         {
           "pattern": "〜てみる",
@@ -183,7 +208,12 @@
           "formation": "調べる → 調べて + みました",
           "example": "この料理を食べてみました。",
           "exampleRomaji": "Kono ryōri o tabete mimashita.",
-          "translation": "I tried eating this dish."
+          "translation": "I tried eating this dish.",
+          "lesson": {
+            "pattern": "てみる",
+            "explanation": "Use the te form of a verb followed by miru to mean try doing something. The polite past ending mashita tells us the action was already tried.",
+            "excerptMeaning": "I tried looking it up."
+          }
         }
       ]
     },
@@ -241,7 +271,12 @@
           "formation": "Place + で (context) + は (topic/contrast).",
           "example": "学校では日本語を話します。",
           "exampleRomaji": "Gakkō de wa Nihongo o hanashimasu.",
-          "translation": "At school, we speak Japanese."
+          "translation": "At school, we speak Japanese.",
+          "lesson": {
+            "pattern": "では",
+            "explanation": "Use de to mark the setting and wa to make that setting the topic or highlight a contrast.",
+            "excerptMeaning": "In Japan."
+          }
         },
         {
           "pattern": "〜たり、〜たりする",
@@ -252,7 +287,12 @@
           "formation": "Past plain verb + り; repeat, then する. 食べた → 食べたり.",
           "example": "本を読んだり、音楽を聞いたりします。",
           "exampleRomaji": "Hon o yondari, ongaku o kiitari shimasu.",
-          "translation": "I do things like reading books and listening to music."
+          "translation": "I do things like reading books and listening to music.",
+          "lesson": {
+            "pattern": "たり、たりする",
+            "explanation": "Use the plain past form of a verb plus ri, and finish with suru. This lists examples of actions rather than an exhaustive list.",
+            "excerptMeaning": "Doing things like eating cake and chicken."
+          }
         },
         {
           "pattern": "〜そうです（伝聞）",
@@ -263,7 +303,12 @@
           "formation": "Plain form + そうです.",
           "example": "明日は雨が降るそうです。",
           "exampleRomaji": "Ashita wa ame ga furu sō desu.",
-          "translation": "I heard it will rain tomorrow."
+          "translation": "I heard it will rain tomorrow.",
+          "lesson": {
+            "pattern": "そうです",
+            "explanation": "Attach this expression to a plain statement when passing on something you heard or read. It is not the pattern for describing how something looks.",
+            "excerptMeaning": "I heard that people do things like eating."
+          }
         }
       ]
     },
@@ -331,7 +376,12 @@
           "formation": "Place + には + thing + が + ある. あって is the て-form of ある.",
           "example": "公園には木がたくさんあります。",
           "exampleRomaji": "Kōen ni wa ki ga takusan arimasu.",
-          "translation": "There are many trees in the park."
+          "translation": "There are many trees in the park.",
+          "lesson": {
+            "pattern": "には、がある",
+            "explanation": "Use this pattern to describe something that exists in a place. The particle wa adds emphasis to the location.",
+            "excerptMeaning": "There are many beautiful decorative lights in town."
+          }
         },
         {
           "pattern": "〜て、…",
@@ -342,7 +392,12 @@
           "formation": "ある → あって; then continue with the next clause.",
           "example": "部屋は広くて、明るいです。",
           "exampleRomaji": "Heya wa hirokute, akarui desu.",
-          "translation": "The room is spacious and bright."
+          "translation": "The room is spacious and bright.",
+          "lesson": {
+            "pattern": "て",
+            "explanation": "Use a te form to connect a clause to the next part of a sentence. Here, the presence of decorative lights sets the scene.",
+            "excerptMeaning": "There are lots of them, and..."
+          }
         },
         {
           "pattern": "〜になる",
@@ -353,7 +408,12 @@
           "formation": "賑やか (な-adjective) + に + なる.",
           "example": "街が静かになります。",
           "exampleRomaji": "Machi ga shizuka ni narimasu.",
-          "translation": "The town becomes quiet."
+          "translation": "The town becomes quiet.",
+          "lesson": {
+            "pattern": "になる",
+            "explanation": "Use ni naru after a noun or a na adjective to describe becoming something. With an i adjective, change the ending to ku before naru.",
+            "excerptMeaning": "Becomes lively."
+          }
         },
         {
           "pattern": "〜そうです（伝聞）",
@@ -364,7 +424,12 @@
           "formation": "Plain verb + そうです.",
           "example": "お店は明日開くそうです。",
           "exampleRomaji": "Omise wa ashita aku sō desu.",
-          "translation": "I heard the shop opens tomorrow."
+          "translation": "I heard the shop opens tomorrow.",
+          "lesson": {
+            "pattern": "そうです",
+            "explanation": "Attach this expression to a plain statement to report something you heard or learned.",
+            "excerptMeaning": "I heard it becomes lively."
+          }
         }
       ]
     },
@@ -454,7 +519,12 @@
           "formation": "Plain statement + と + 思う. 面白い + と + 思った.",
           "example": "この本は面白いと思います。",
           "exampleRomaji": "Kono hon wa omoshiroi to omoimasu.",
-          "translation": "I think this book is interesting."
+          "translation": "I think this book is interesting.",
+          "lesson": {
+            "pattern": "と思う",
+            "explanation": "Place the particle to after a plain statement, followed by omou, to express a thought or opinion. The past form means thought.",
+            "excerptMeaning": "I thought it was interesting."
+          }
         },
         {
           "pattern": "〜のは…",
@@ -465,7 +535,12 @@
           "formation": "Plain clause + の + は + explanation.",
           "example": "好きなのは日本の料理です。",
           "exampleRomaji": "Suki na no wa Nihon no ryōri desu.",
-          "translation": "What I like is Japanese food."
+          "translation": "What I like is Japanese food.",
+          "lesson": {
+            "pattern": "のは",
+            "explanation": "Use no to turn an idea into a noun-like phrase, and wa to introduce what you want to say about it.",
+            "excerptMeaning": "What I found interesting was..."
+          }
         },
         {
           "pattern": "〜とは違って",
@@ -476,7 +551,12 @@
           "formation": "Noun + と + は + 違って.",
           "example": "昨日とは違って、今日は暖かいです。",
           "exampleRomaji": "Kinō to wa chigatte, kyō wa atatakai desu.",
-          "translation": "Unlike yesterday, today is warm."
+          "translation": "Unlike yesterday, today is warm.",
+          "lesson": {
+            "pattern": "とは違って",
+            "explanation": "Use this expression after a noun to show how something differs from another thing.",
+            "excerptMeaning": "Unlike New Year."
+          }
         },
         {
           "pattern": "〜として",
@@ -487,7 +567,12 @@
           "formation": "Noun + として.",
           "example": "先生として働いています。",
           "exampleRomaji": "Sensei to shite hataraite imasu.",
-          "translation": "I work as a teacher."
+          "translation": "I work as a teacher.",
+          "lesson": {
+            "pattern": "として",
+            "explanation": "Use this expression after a noun to describe a role, purpose, or how something is treated.",
+            "excerptMeaning": "As an ordinary day."
+          }
         },
         {
           "pattern": "動詞＋人",
@@ -498,7 +583,12 @@
           "formation": "Plain verb + noun. No relative pronoun is needed.",
           "example": "日本語を話す人がいます。",
           "exampleRomaji": "Nihongo o hanasu hito ga imasu.",
-          "translation": "There are people who speak Japanese."
+          "translation": "There are people who speak Japanese.",
+          "lesson": {
+            "pattern": "動詞、人",
+            "explanation": "Put a plain verb directly before a noun to describe it. Japanese does not need a word like who or which.",
+            "excerptMeaning": "People who spend the day."
+          }
         },
         {
           "pattern": "〜ということです",
@@ -509,7 +599,12 @@
           "formation": "Plain clause + ということです.",
           "example": "大切なのは毎日練習するということです。",
           "exampleRomaji": "Taisetsu na no wa mainichi renshū suru to iu koto desu.",
-          "translation": "The important thing is to practise every day."
+          "translation": "The important thing is to practise every day.",
+          "lesson": {
+            "pattern": "ということです",
+            "explanation": "Use this expression to summarize or explain the point of a statement. Here it completes the earlier expression introducing what was interesting.",
+            "excerptMeaning": "The point is that there are many such people."
+          }
         }
       ]
     },
@@ -572,7 +667,12 @@
           "formation": "Place or means + で + action verb.",
           "example": "バスで学校へ行きます。",
           "exampleRomaji": "Basu de gakkō e ikimasu.",
-          "translation": "I go to school by bus."
+          "translation": "I go to school by bus.",
+          "lesson": {
+            "pattern": "で",
+            "explanation": "The particle de can mark the place where an action happens or the means used to do it. Here it describes the means.",
+            "excerptMeaning": "With my own eyes."
+          }
         },
         {
           "pattern": "〜てみたい",
@@ -583,7 +683,12 @@
           "formation": "見る → 見て + みる → 見てみたい; です makes it polite.",
           "example": "日本でラーメンを食べてみたいです。",
           "exampleRomaji": "Nihon de rāmen o tabete mitai desu.",
-          "translation": "I would like to try ramen in Japan."
+          "translation": "I would like to try ramen in Japan.",
+          "lesson": {
+            "pattern": "てみたい",
+            "explanation": "Use the te form of a verb followed by mitai to express wanting to try an action or experience something. Add desu to be polite.",
+            "excerptMeaning": "I would like to try seeing it."
+          }
         }
       ]
     },
@@ -618,7 +723,12 @@
           "formation": "A fixed expression used at the start of a sentence.",
           "example": "それでは、始めましょう。",
           "exampleRomaji": "Soredewa, hajimemashō.",
-          "translation": "Well then, let's begin."
+          "translation": "Well then, let's begin.",
+          "lesson": {
+            "pattern": "それでは",
+            "explanation": "This is a fixed expression that means well then or in that case. It often introduces a farewell or a transition.",
+            "excerptMeaning": "Well then."
+          }
         },
         {
           "pattern": "また",
@@ -629,7 +739,12 @@
           "formation": "また + a future action, or used alone as a short goodbye.",
           "example": "また会いましょう。",
           "exampleRomaji": "Mata aimashō.",
-          "translation": "Let's meet again."
+          "translation": "Let's meet again.",
+          "lesson": {
+            "pattern": "また",
+            "explanation": "This word means again. In a short farewell, the speaker can leave out the rest of the sentence.",
+            "excerptMeaning": "See you again."
+          }
         }
       ]
     }
