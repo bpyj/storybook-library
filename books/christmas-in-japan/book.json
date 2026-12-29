@@ -39,7 +39,86 @@
   ],
   "pages": [
     {
-      "id": 1,
+      "alt": "Mikan, Yuki and Kuma enjoy a cozy Christmas together",
+      "kanji": "皆さんは、どんなクリスマスを過ごしていますか。",
+      "kana": "みなさんは、どんな クリスマスを すごしていますか。",
+      "romaji": "Minasan wa, donna kurisumasu o sugoshite imasu ka.",
+      "english": "How are you spending Christmas?",
+      "words": [
+        [
+          "皆さん",
+          "みなさん",
+          "Minasan · everyone"
+        ],
+        [
+          "どんな",
+          "どんな",
+          "Donna · what kind of"
+        ],
+        [
+          "クリスマス",
+          "クリスマス",
+          "Kurisumasu · Christmas"
+        ],
+        [
+          "過ごしています",
+          "すごしています",
+          "Sugoshite imasu · are spending"
+        ],
+        [
+          "か",
+          "か",
+          "Ka · question particle"
+        ]
+      ],
+      "image": "pages/intro.webp",
+      "aspectRatio": "1000 / 900",
+      "id": 1
+    },
+    {
+      "alt": "The three friends learn about Christmas in Japan",
+      "kanji": "それで、最近、日本のクリスマスについて調べてみました。",
+      "kana": "それで、さいきん、にほんの クリスマスに ついて しらべてみました。",
+      "romaji": "Sorede, saikin, Nihon no kurisumasu ni tsuite shirabete mimashita.",
+      "english": "So, recently, I looked into Christmas in Japan.",
+      "words": [
+        [
+          "それで",
+          "それで",
+          "Sorede · so, therefore"
+        ],
+        [
+          "最近",
+          "さいきん",
+          "Saikin · recently"
+        ],
+        [
+          "日本",
+          "にほん",
+          "Nihon · Japan"
+        ],
+        [
+          "クリスマス",
+          "クリスマス",
+          "Kurisumasu · Christmas"
+        ],
+        [
+          "について",
+          "ついて",
+          "Ni tsuite · about"
+        ],
+        [
+          "調べてみました",
+          "しらべてみました",
+          "Shirabete mimashita · tried looking up"
+        ]
+      ],
+      "image": "pages/research.webp",
+      "aspectRatio": "1000 / 834",
+      "id": 2
+    },
+    {
+      "id": 3,
       "alt": "Friends enjoy Christmas cake and chicken",
       "kanji": "日本では、クリスマスにケーキを食べたり、チキンを食べたりするそうです。",
       "kana": "にほんでは、クリスマスに ケーキを たべたり、チキンを たべたり するそうです。",
@@ -84,7 +163,7 @@
       }
     },
     {
-      "id": 2,
+      "id": 4,
       "alt": "Three friends walk through streets decorated with Christmas lights",
       "kanji": "それから、街には綺麗なイルミネーションがたくさんあって、とても賑やかになるそうです。",
       "kana": "それから、まちには きれいな イルミネーションが たくさん あって、とても にぎやかに なるそうです。",
@@ -139,7 +218,84 @@
       }
     },
     {
-      "id": 3,
+      "alt": "The friends discover how Christmas and New Year differ in Japan",
+      "kanji": "でも、面白いと思ったのは、日本ではクリスマスはお正月とは違って、普通の日として過ごす人も多いということです。",
+      "kana": "でも、おもしろいと おもったのは、にほんでは クリスマスは おしょうがつとは ちがって、ふつうの ひとして すごす ひとも おおいということです。",
+      "romaji": "Demo, omoshiroi to omotta no wa, Nihon de wa kurisumasu wa oshōgatsu to wa chigatte, futsū no hi to shite sugosu hito mo ōi to iu koto desu.",
+      "english": "But what I found interesting was that in Japan, unlike New Year, many people spend Christmas like an ordinary day.",
+      "words": [
+        [
+          "面白い",
+          "おもしろい",
+          "Omoshiroi · interesting"
+        ],
+        [
+          "思った",
+          "おもった",
+          "Omotta · thought"
+        ],
+        [
+          "日本",
+          "にほん",
+          "Nihon · Japan"
+        ],
+        [
+          "クリスマス",
+          "クリスマス",
+          "Kurisumasu · Christmas"
+        ],
+        [
+          "お正月",
+          "おしょうがつ",
+          "Oshōgatsu · New Year"
+        ],
+        [
+          "違って",
+          "ちがって",
+          "Chigatte · unlike, differing from"
+        ],
+        [
+          "普通",
+          "ふつう",
+          "Futsū · ordinary"
+        ],
+        [
+          "日",
+          "ひ",
+          "Hi · day"
+        ],
+        [
+          "として",
+          "として",
+          "To shite · as"
+        ],
+        [
+          "過ごす",
+          "すごす",
+          "Sugosu · spend time"
+        ],
+        [
+          "人",
+          "ひと",
+          "Hito · person"
+        ],
+        [
+          "多い",
+          "おおい",
+          "Ōi · many"
+        ],
+        [
+          "ということです",
+          "ということです",
+          "To iu koto desu · the point is that"
+        ]
+      ],
+      "image": "pages/traditions.webp",
+      "aspectRatio": "1000 / 724",
+      "id": 5
+    },
+    {
+      "id": 6,
       "alt": "Mikan dreams of experiencing Christmas in Japan",
       "kanji": "私は、いつか日本でクリスマスの雰囲気を自分の目で見てみたいです。",
       "kana": "わたしは、いつか にほんで クリスマスの ふんいきを じぶんの めで みてみたいです。",
@@ -187,6 +343,29 @@
       "audio": {
         "ja-JP": "audio/ja/page-03.mp3"
       }
+    },
+    {
+      "alt": "Mikan, Yuki and Kuma say goodbye",
+      "kanji": "それでは、また。",
+      "kana": "それでは、また。",
+      "romaji": "Soredewa, mata.",
+      "english": "Well then, see you again.",
+      "words": [
+        [
+          "それでは",
+          "それでは",
+          "Soredewa · well then"
+        ],
+        [
+          "また",
+          "また",
+          "Mata · again, see you"
+        ]
+      ],
+      "image": "pages/goodbye.webp",
+      "aspectRatio": "1000 / 909",
+      "id": 7
     }
-  ]
+  ],
+  "edition": 2
 }

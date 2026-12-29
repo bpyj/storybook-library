@@ -23,10 +23,10 @@
         "Festivals"
       ],
       "difficulty": "Beginner",
-      "cover": "books/christmas-in-japan/pages/03.webp",
+      "cover": "books/christmas-in-japan/pages/intro.webp",
       "bookFile": "books/christmas-in-japan/book.json",
-      "pageCount": 3,
-      "status": "Preview"
+      "pageCount": 7,
+      "edition": 2
     }
   ]
 }
