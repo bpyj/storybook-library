@@ -139,10 +139,21 @@ function setGrammarStatus(text){const status=$("grammar-audio-status");status.te
 function clearGrammarAudio(){if(grammarButton){grammarButton.textContent="🔊";grammarButton.setAttribute("aria-pressed","false");grammarButton.setAttribute("aria-label",grammarButton.dataset.label);grammarButton=null}grammarUtterances=[];setGrammarStatus("")}
 function stopGrammarAudio(){if(grammarButton){stop();setGrammarStatus("Lesson stopped.")}}
 function closeGrammar(){stopGrammarAudio();const sheet=$("grammar-sheet");if(sheet.open)sheet.close()}
-function grammarLessonSegments(g){const l=g.lesson||{},segments=[];const en=text=>{if(text)segments.push({text,lang:"en-US"})};const ja=text=>{if(text)segments.push({text,lang:"ja-JP"})};
-en("The grammar pattern is.");ja(l.pattern||String(g.pattern||"").replace(/[〜～…＋]/g," ").trim());en(l.explanation||g.meaning);
-if(g.excerpt){en("In the story, we heard.");ja(g.excerpt);if(l.excerptMeaning)en(l.excerptMeaning)}
-if(g.example){en("Here is another example.");ja(g.example);if(g.translation)en(g.translation)}
+function grammarLessonSegments(g){
+const segments=[],add=(text,lang)=>{text=String(text||"").trim();if(text&&/[\p{L}\p{N}]/u.test(text))segments.push({text,lang})};
+const en=text=>add(text,"en-US"),ja=text=>add(text,"ja-JP");
+// Use the displayed explanation, switching voices for any Japanese terms within it.
+const mixed=text=>{const pieces=String(text||"").split(/([\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]+(?:[、。・][\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}ー]+)*)/u);
+pieces.forEach((part,i)=>{if(i%2)ja(part==="は"?"わ":part);else en(part)})};
+const raw=String(g.meaning||"").trim(),verbs={Asks:"ask",Describes:"describe",Turns:"turn",Connects:"connect",Sets:"set",Lists:"list",Reports:"report",Expresses:"express",Compares:"compare",Marks:"mark",Summarizes:"summarize"};
+let meaning=raw.replace(/^(Asks|Describes|Turns|Connects|Sets|Lists|Reports|Expresses|Compares|Marks|Summarizes)\b/,v=>"It is used to "+verbs[v]);
+if(/^Means\b/.test(meaning))meaning=meaning.replace(/^Means\b/,"It means");
+else if(/^Try doing\b/.test(meaning))meaning=meaning.replace(/^Try doing\b/,"It means to try doing");
+else if(/^A transition\b/.test(meaning))meaning="It is "+meaning.charAt(0).toLowerCase()+meaning.slice(1);
+const pattern=String(g.pattern||"").replace(/^[〜～]+/,"").replace(/[〜～]/g,"、").replace(/…/g,"").replace(/[＋+]/g,"、プラス、").replace(/[／/]/g,"、").replace(/[（(]/g,"、").replace(/[）)]/g,"").replace(/・/g,"、").replace(/、+/g,"、").replace(/、$/,"").trim();
+en("The grammar pattern is");ja(pattern||g.lesson?.pattern);if(meaning)mixed(meaning);
+if(g.excerpt){en("The phrase is");ja(g.excerpt)}
+if(g.example){en("Another example is");ja(g.example);if(g.translation)en(g.translation)}
 return segments}
 function playGrammarLesson(g,button){if(grammarButton===button){stopGrammarAudio();return}
 stop();if(!("speechSynthesis" in window)||typeof SpeechSynthesisUtterance==="undefined"){setGrammarStatus("Device speech is unavailable in this browser.");return}
