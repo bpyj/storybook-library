@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "id": "christmas-in-japan",
+  "title": "Christmas in Japan",
+  "subtitle": "みかん・ゆき・くま",
+  "defaultMode": "kanji",
+  "translationMode": "english",
+  "readingModes": [
+    {
+      "id": "kanji",
+      "label": "Kanji",
+      "locale": "ja-JP",
+      "textKey": "kanji",
+      "speechKey": "kanji",
+      "vocabIndex": 0
+    },
+    {
+      "id": "kana",
+      "label": "Kana",
+      "locale": "ja-JP",
+      "textKey": "kana",
+      "speechKey": "kanji",
+      "vocabIndex": 1
+    },
+    {
+      "id": "romaji",
+      "label": "Romaji",
+      "locale": "ja-JP",
+      "textKey": "romaji",
+      "speechKey": "kanji"
+    },
+    {
+      "id": "english",
+      "label": "English",
+      "locale": "en-US",
+      "textKey": "english",
+      "speechKey": "english"
+    }
+  ],
+  "pages": [
+    {
+      "id": 1,
+      "alt": "Friends enjoy Christmas cake and chicken",
+      "kanji": "日本では、クリスマスにケーキを食べたり、チキンを食べたりするそうです。",
+      "kana": "にほんでは、クリスマスに ケーキを たべたり、チキンを たべたり するそうです。",
+      "romaji": "Nihon de wa, kurisumasu ni kēki o tabetari, chikin o tabetari suru sō desu.",
+      "english": "In Japan, I've heard that people eat cake and chicken at Christmas.",
+      "words": [
+        [
+          "日本",
+          "にほん",
+          "Nihon · Japan"
+        ],
+        [
+          "クリスマス",
+          "クリスマス",
+          "Kurisumasu · Christmas"
+        ],
+        [
+          "ケーキ",
+          "ケーキ",
+          "Kēki · cake"
+        ],
+        [
+          "食べたり",
+          "たべたり",
+          "Tabetari · doing things such as eating (~たり)"
+        ],
+        [
+          "チキン",
+          "チキン",
+          "Chikin · chicken"
+        ],
+        [
+          "そうです",
+          "そうです",
+          "Sō desu · I hear that / apparently"
+        ]
+      ],
+      "image": "pages/01.webp",
+      "aspectRatio": "1000 / 813",
+      "audio": {
+        "ja-JP": "audio/ja/page-01.mp3"
+      }
+    },
+    {
+      "id": 2,
+      "alt": "Three friends walk through streets decorated with Christmas lights",
+      "kanji": "それから、街には綺麗なイルミネーションがたくさんあって、とても賑やかになるそうです。",
+      "kana": "それから、まちには きれいな イルミネーションが たくさん あって、とても にぎやかに なるそうです。",
+      "romaji": "Sorekara, machi ni wa kirei na iruminēshon ga takusan atte, totemo nigiyaka ni naru sō desu.",
+      "english": "And I've heard the streets become very lively, with lots of beautiful illuminations.",
+      "words": [
+        [
+          "それから",
+          "それから",
+          "Sorekara · and then"
+        ],
+        [
+          "街",
+          "まち",
+          "Machi · town, streets"
+        ],
+        [
+          "綺麗",
+          "きれい",
+          "Kirei · beautiful"
+        ],
+        [
+          "イルミネーション",
+          "イルミネーション",
+          "Iruminēshon · decorative lights"
+        ],
+        [
+          "たくさん",
+          "たくさん",
+          "Takusan · many, a lot"
+        ],
+        [
+          "賑やか",
+          "にぎやか",
+          "Nigiyaka · lively"
+        ],
+        [
+          "なる",
+          "なる",
+          "Naru · become"
+        ],
+        [
+          "そうです",
+          "そうです",
+          "Sō desu · I hear that"
+        ]
+      ],
+      "image": "pages/02.webp",
+      "aspectRatio": "1000 / 775",
+      "audio": {
+        "ja-JP": "audio/ja/page-02.mp3"
+      }
+    },
+    {
+      "id": 3,
+      "alt": "Mikan dreams of experiencing Christmas in Japan",
+      "kanji": "私は、いつか日本でクリスマスの雰囲気を自分の目で見てみたいです。",
+      "kana": "わたしは、いつか にほんで クリスマスの ふんいきを じぶんの めで みてみたいです。",
+      "romaji": "Watashi wa, itsuka Nihon de kurisumasu no fun'iki o jibun no me de mite mitai desu.",
+      "english": "Someday, I'd like to experience the Christmas atmosphere in Japan with my own eyes.",
+      "words": [
+        [
+          "私",
+          "わたし",
+          "Watashi · I"
+        ],
+        [
+          "いつか",
+          "いつか",
+          "Itsuka · someday"
+        ],
+        [
+          "日本",
+          "にほん",
+          "Nihon · Japan"
+        ],
+        [
+          "雰囲気",
+          "ふんいき",
+          "Fun'iki · atmosphere"
+        ],
+        [
+          "自分",
+          "じぶん",
+          "Jibun · oneself"
+        ],
+        [
+          "目",
+          "め",
+          "Me · eye"
+        ],
+        [
+          "見てみたい",
+          "みてみたい",
+          "Mite mitai · would like to try seeing"
+        ]
+      ],
+      "image": "pages/03.webp",
+      "aspectRatio": "1000 / 813",
+      "audio": {
+        "ja-JP": "audio/ja/page-03.mp3"
+      }
+    }
+  ]
+}

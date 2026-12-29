@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "id": "christmas-in-japan",
+      "title": "Christmas in Japan",
+      "originalTitle": "日本のクリスマス",
+      "series": "Mikan, Yuki & Kuma",
+      "description": "Mikan, Yuki and Kuma discover the festive traditions and sparkling Christmas lights of Japan.",
+      "languages": [
+        {
+          "code": "ja",
+          "label": "Japanese"
+        },
+        {
+          "code": "en",
+          "label": "English"
+        }
+      ],
+      "ageGroup": "4–7",
+      "themes": [
+        "Culture",
+        "Festivals"
+      ],
+      "difficulty": "Beginner",
+      "cover": "books/christmas-in-japan/pages/03.webp",
+      "bookFile": "books/christmas-in-japan/book.json",
+      "pageCount": 3,
+      "status": "Preview"
+    }
+  ]
+}
