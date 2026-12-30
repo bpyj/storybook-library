@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Game time · Storybook Library</title><link rel="stylesheet" href="assets/game.css?v=ja-font-1"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" href="apple-touch-icon.png"></head>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Game time · Storybook Library</title><link rel="stylesheet" href="assets/game.css?v=quiz-menu1"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" type="image/png" href="apple-touch-icon.png"></head>
 <body><main class="game-shell">
 <header class="game-header"><a id="back" class="back" href="index.html">← Story</a><div class="game-heading"><h1 id="game-heading-title">Game time</h1><p id="book-title">Storybook Library</p></div><div id="progress-count" aria-live="polite"></div></header>
 <div id="progress" class="progress" aria-hidden="true"></div>
-<section id="game-area" class="game-area" aria-labelledby="question">
+<section id="game-menu" class="game-menu" hidden><h2>Choose a quiz</h2><div class="quiz-menu-options"><button id="story-start" class="quiz-card"><span class="quiz-icon">📖</span><strong>Story Quiz</strong><small>Comprehension, pictures and vocabulary</small></button><a id="grammar-start" class="quiz-card" href="grammar-game.html" hidden><span class="quiz-icon">💡</span><strong>Grammar Quiz</strong><small>Short rounds of mixed grammar questions</small></a></div></section><section id="game-area" class="game-area" aria-labelledby="question">
 <div class="prompt"><h2 id="question">Loading…</h2><p id="romaji" hidden></p><p id="english" hidden></p></div>
 <div id="choices" class="choices"></div>
 <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
 </section>
-<section id="finished" class="finished" hidden><div class="star" aria-hidden="true">⭐</div><h2>Well done!</h2><p>You completed the game!</p><p id="finish-count"></p><div class="finish-actions"><button id="replay">Play again</button><a href="index.html" class="primary">Back to library</a></div></section>
+<section id="finished" class="finished" hidden><div class="star" aria-hidden="true">⭐</div><h2>Well done!</h2><p>You completed the game!</p><p id="finish-count"></p><div class="finish-actions"><button id="replay">Play again</button><button id="games-menu">Choose another quiz</button><a href="index.html" class="primary">Back to library</a></div></section>
 <footer id="dock" class="dock" hidden><div class="tools"><button id="listen" aria-label="Read question in Japanese">🔊 Listen</button><button id="hint" aria-pressed="false">Romaji / English</button></div><button id="next-question" class="primary" disabled>Next question →</button></footer>
-</main><script src="assets/game.js?v=ja-1" defer></script></body></html>
+</main><script src="assets/game.js?v=quiz-menu1" defer></script></body></html>
